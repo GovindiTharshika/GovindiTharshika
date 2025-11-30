@@ -6,6 +6,7 @@
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=govinditharshika" alt="govinditharshika" /></a> </p>
 
 - 📫 How to reach me **govindiedirisinghe@gmail.com**
+- Portfolio- <a href="https://govinditharshika.github.io/GOVINDI/"> https://govinditharshika.github.io/GOVINDI/</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
