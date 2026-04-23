@@ -124,14 +124,7 @@
   <a href="https://linkedin.com/in/govindi-tharshika-377918200"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <b>Open to:</b> Freelance Projects • Open Source Collaboration • Full-time Opportunities
-</p>
 
-<p align="center">
-  <i>"Perfection is not attainable, but if we chase perfection, we can catch excellence."</i><br>
-  🏆 <b>Always Learning | Always Building | Always Improving</b>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" />
