@@ -68,6 +68,30 @@
   </tr>
 </table>
 
+
+### 🤖 RPA & Intelligent Automation
+
+<table align="center">
+  <tr>
+    <td align="center" width="180">
+      <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" height="28" /><br>
+      <b>UiPath Automation</b><br>
+      <sub>Studio • StudioX • Orchestrator</sub>
+    </td>
+    <td align="center" width="180">
+      <img src="https://img.shields.io/badge/RPA-0e75b6?style=for-the-badge" height="28" /><br>
+      <b>Workflow Automation</b><br>
+      <sub>REFramework • Queues • ADLC</sub>
+    </td>
+    <td align="center" width="180">
+      <img src="https://img.shields.io/badge/OCR-6A5ACD?style=for-the-badge" height="28" /><br>
+      <b>Document Processing</b><br>
+      <sub>OCR • Tesseract • AI Computer Vision</sub>
+    </td>
+  </tr>
+</table>
+
+
 ### 🎨 Creative Suite & 📂 Project Management
 <table align="center">
   <tr>
